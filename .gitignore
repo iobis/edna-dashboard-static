@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Large binary assets are not versioned (about 1.3 GB). They are deployed with
+# deploy/deploy.sh and can be fetched from the server with deploy/fetch-images.sh.
+assets-src/
+public/images/gallery/
+public/images/front_gallery/
